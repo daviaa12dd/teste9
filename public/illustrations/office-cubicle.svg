@@ -1,0 +1,53 @@
+<svg viewBox="0 0 450 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .office-elements { fill: currentColor; opacity: 0.8; }
+      .office-light { fill: currentColor; opacity: 0.6; }
+      .office-dark { fill: currentColor; opacity: 0.9; }
+    </style>
+  </defs>
+  
+  <!-- Desk -->
+  <rect x="50" y="250" width="350" height="20" class="office-dark" rx="4"/>
+  
+  <!-- Computer Monitor -->
+  <rect x="120" y="180" width="80" height="60" class="office-elements" rx="4"/>
+  <rect x="125" y="185" width="70" height="45" class="office-light" rx="2"/>
+  
+  <!-- Monitor Stand -->
+  <rect x="155" y="240" width="10" height="15" class="office-elements"/>
+  <rect x="145" y="250" width="30" height="5" class="office-elements" rx="2"/>
+  
+  <!-- Keyboard -->
+  <rect x="130" y="275" width="60" height="15" class="office-elements" rx="3"/>
+  
+  <!-- Mouse -->
+  <ellipse cx="210" cy="285" rx="8" ry="12" class="office-elements"/>
+  
+  <!-- Chair -->
+  <circle cx="320" cy="320" r="25" class="office-elements"/>
+  <rect x="315" y="295" width="10" height="40" class="office-dark"/>
+  <rect x="300" y="340" width="40" height="8" class="office-elements"/>
+  
+  <!-- Office Plant -->
+  <ellipse cx="380" cy="240" rx="15" ry="20" class="office-light"/>
+  <rect x="375" y="250" width="10" height="20" class="office-elements"/>
+  
+  <!-- Partition Walls -->
+  <rect x="30" y="100" width="8" height="180" class="office-elements"/>
+  <rect x="30" y="100" width="200" height="8" class="office-elements"/>
+  <rect x="422" y="100" width="8" height="180" class="office-elements"/>
+  
+  <!-- Ceiling Light -->
+  <rect x="180" y="50" width="90" height="12" class="office-light" rx="6"/>
+  
+  <!-- Documents on Desk -->
+  <rect x="250" y="255" width="40" height="30" class="office-light" rx="2"/>
+  <rect x="255" y="260" width="30" height="2" class="office-elements"/>
+  <rect x="255" y="265" width="25" height="2" class="office-elements"/>
+  <rect x="255" y="270" width="35" height="2" class="office-elements"/>
+  
+  <!-- Coffee Mug -->
+  <ellipse cx="320" cy="265" rx="8" ry="6" class="office-elements"/>
+  <rect x="325" y="262" width="8" height="3" class="office-elements"/>
+</svg>

@@ -1,0 +1,1 @@
+ALTER TABLE "lipi_users" ADD COLUMN "username" text;
